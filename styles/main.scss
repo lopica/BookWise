@@ -1,0 +1,35 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  // what 1 rem is
+  font-size: 62.5%;
+}
+
+body {
+  box-sizing: border-box;
+  font-size: 1.6rem;
+}
+
+.container {
+  &-admin {
+    min-height: 100svh !important;
+  }
+}
+
+.divider {
+  margin: 0.5rem 0;
+  height: 1px;
+  background-image: repeating-linear-gradient(
+    to right,
+    #8c8e98,
+    /* dash màu */ #8c8e98 2px,
+    /* độ dài dash */ transparent 2px,
+    transparent 9px /* khoảng cách giữa các dash */
+  );
+}
